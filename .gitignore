@@ -1,0 +1,51 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and env files
+venv/
+.env
+.env.*
+.venv/
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checkers & linters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter/IPython
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Streamlit/Config (avoid committing secrets)
+.streamlit/
+
+# Logs
+*.log
+
+# Local app data
+*.sqlite3
+
+# Node/npm (if ever added)
+node_modules/
+
+

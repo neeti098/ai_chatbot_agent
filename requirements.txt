@@ -1,0 +1,13 @@
+python-dotenv>=1.0.1
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+streamlit>=1.36.0
+requests>=2.32.2
+pydantic>=2.8.2
+langchain>=0.2.11
+langchain-community>=0.2.10
+langchain-openai>=0.1.21
+langchain-groq>=0.1.6
+langgraph>=0.2.14
+ollama>=0.3.0
+
